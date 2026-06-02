@@ -89,7 +89,7 @@ Inventory-System/
 ### Clone Repository
 
 ```bash
-git clone <https://github.com/rajan7488/Full-stack-Inventory-Order-Management>
+git clone <https://github.com/Puja4738/Inventory-Management-System.git>
 cd Inventory-System
 ```
 
@@ -155,6 +155,6 @@ POSTGRES_PASSWORD=password
 
 ## Author
 
-Rajan Kumar
+Puja Kumari
 
 Full Stack Developer
