@@ -6,7 +6,7 @@ A full-stack Inventory & Order Management System built with React, FastAPI, Post
 
 ## Backend URL :- https://full-stack-inventory-order-management.onrender.com
 
-## Backend Docker Hub Image Link :- https://hub.docker.com/r/rajansi7488/inventory-system-backend
+## Backend Docker Hub Image Link :- https://hub.docker.com/r/puja3847/inventory-backend
 
 ## Features
 
